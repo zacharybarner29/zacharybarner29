@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+My name is Zachary Barner, and I am a Student at Latin School of Chicago. I am currently taking an advanced computer science course at my school, where I hope to expand my knowledge and experience using Python. I have learned how to incorporate topics in my code, such as loops, lists, and functions, and I am excited to learn more ways to implement code. In the future, I want to practice using complicated math and science concepts in my code, which would be useful in these subjects.
 <!--
 **zacharybarner29/zacharybarner29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
